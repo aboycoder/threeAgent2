@@ -1,0 +1,29 @@
+{
+  "name": "three-agent",
+  "version": "1.0.0",
+  "description": "Three AI Coding Agents in one project — OpenAI Codex style, Claude Agent style, and OpenCode style",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "codex": "tsx src/codex/run.ts",
+    "claude": "tsx src/claude/run.ts",
+    "opencode": "tsx src/opencode/run.ts",
+    "test": "vitest run"
+  },
+  "keywords": ["ai", "agent", "coding", "codex", "claude", "opencode"],
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.73.0",
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.7.3",
+    "tsx": "^4.19.0",
+    "vitest": "^2.1.0"
+  }
+}
